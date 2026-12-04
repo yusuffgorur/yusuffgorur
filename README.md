@@ -1,20 +1,20 @@
-# Hi, I'm Yusuf
+# Merhaba, ben Yusuf
 
-I build Python tools around automation, data analysis, and practical AI workflows.
+Python ile otomasyon araçları, veri analizi ve pratik yapay zeka uygulamaları geliştiriyorum.
 
-## Focus Areas
+## Odaklandığım Alanlar
 
-- **Automation & CLI Tools:** file pipelines, scheduled bots, SQLite-backed utilities
-- **Data Analysis:** time-series forecasting, anomaly detection, visualization with NumPy, SciPy, and Matplotlib
-- **AI / RAG:** local document indexing, retrieval systems, and LLM integrations
+- **Otomasyon ve CLI Araçları:** dosya düzenleme, zamanlanmış botlar, SQLite tabanlı yardımcı araçlar
+- **Veri Analizi:** NumPy, SciPy ve Matplotlib ile zaman serisi tahmini, anomali tespiti ve görselleştirme
+- **Yapay Zeka / RAG:** yerel belge indeksleme, arama sistemleri ve LLM entegrasyonları
 
-## Featured Projects
+## Öne Çıkan Projeler
 
-- **[local-doc-qa](https://github.com/yusuffgorur/local-doc-qa)** — Local PDF/Markdown RAG assistant with TF-IDF vector search, Gemini API integration, and a lightweight web UI.
-- **[sales-pulse](https://github.com/yusuffgorur/sales-pulse)** — Sales analytics, Z-score anomaly detection, and seasonal revenue forecasting with generated charts and dashboard.
-- **[folder-tidy](https://github.com/yusuffgorur/folder-tidy)** — Directory organizer and SHA-256 duplicate file cleaner CLI with YAML rules, dry-run preview, and undo history.
-- **[pulse-watch](https://github.com/yusuffgorur/pulse-watch)** — Scheduled RSS/Atom tracker with keyword filters, SQLite deduplication, Markdown digests, and Discord/Telegram alerts.
+- **[local-doc-qa](https://github.com/yusuffgorur/local-doc-qa)** — PDF ve Markdown dosyaları için TF-IDF vektör aramalı, Gemini API destekli yerel RAG asistanı ve web arayüzü.
+- **[sales-pulse](https://github.com/yusuffgorur/sales-pulse)** — Satış verisi analizi, Z-score anomali tespiti, mevsimsel gelir tahmini ve yerel grafik paneli.
+- **[folder-tidy](https://github.com/yusuffgorur/folder-tidy)** — YAML kuralları, önizleme (`dry-run`), geri alma (`undo`) ve SHA-256 kopya temizleyici içeren klasör düzenleme CLI aracı.
+- **[pulse-watch](https://github.com/yusuffgorur/pulse-watch)** — Anahtar kelime filtreli, SQLite destekli, Markdown özet ve Discord/Telegram bildirimli RSS/Atom takip botu.
 
-## Stack
+## Kullandığım Teknolojiler
 
-`Python` · `NumPy` · `SciPy` · `Matplotlib` · `SQLite` · `GitHub Actions` · `REST APIs`
+`Python` · `NumPy` · `SciPy` · `Matplotlib` · `SQLite` · `GitHub Actions` · `REST API`
